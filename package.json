@@ -1,0 +1,12 @@
+{
+  "name": "rabbitplayer-tools",
+  "version": "1.0.0",
+  "description": "M3U / M3U8 playlist checker and Xtream Codes ⇄ M3U link builder, in plain TypeScript with no dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://rabbitplayer.online/tools",
+  "scripts": {
+    "test": "node --test test/*.test.ts"
+  },
+  "keywords": ["m3u", "m3u8", "iptv", "playlist", "checker", "xtream", "epg", "xmltv"]
+}
